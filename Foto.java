@@ -1,12 +1,13 @@
-public class Foto extends Producto {
+public class Foto {
+    private int id;
     private String fichero;
 
-    public Foto(String fichero) {
+    public Foto(int id, String fichero) {
+        this.id = id;
         this.fichero = fichero;
     }
 
-    @Override
     public void print() {
-        System.out.println("Imprimiendo foto desde el fichero: " + fichero);
+        System.out.println("  Foto #" + id + " - Fichero: " + fichero);
     }
 }

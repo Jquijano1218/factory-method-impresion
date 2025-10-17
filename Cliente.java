@@ -7,6 +7,10 @@ public class Cliente {
         this.nombre = nombre;
     }
 
+    public String getCedula() {
+        return cedula;
+    }
+
     public String getNombre() {
         return nombre;
     }
